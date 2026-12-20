@@ -1,3 +1,4 @@
+import Journey from "./Journey";
 import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "@fontsource/space-grotesk/latin-500.css";
@@ -360,44 +361,7 @@ function App() {
               </div>
             </div>
           </section>
-          <section
-            className="experience section"
-            aria-labelledby="experience-title"
-          >
-            <h2 id="experience-title">The path so far.</h2>
-            <div className="timeline">
-              {[
-                [
-                  "Feb 2025–Apr 2026",
-                  "Fluwsy",
-                  "React & Node.js developer",
-                  "Student job · Hospitality platform development, AWS deployment and application maintenance.",
-                ],
-                [
-                  "Feb–May 2025",
-                  "Forcebit",
-                  "Software engineering intern",
-                  "Desktop monitoring, Python concurrency and Raspberry Pi integration.",
-                ],
-                [
-                  "Sep 2023–Jun 2025",
-                  "HoGent",
-                  "Associate Degree in Programming",
-                  "120 ECTS · Software engineering, web development, databases, team projects and mobile development.",
-                ],
-              ].map(([date, company, role, description]) => (
-                <article className="timeline-item" key={company}>
-                  <p className="eyebrow">{date}</p>
-                  <div>
-                    <h3>
-                      {company} <span>/ {role}</span>
-                    </h3>
-                    <p>{description}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </section>
+          <Journey />
           <section
             className="contact"
             id="contact"
